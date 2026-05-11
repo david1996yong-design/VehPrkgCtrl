@@ -1,0 +1,4 @@
+﻿序号,条件,逻辑关系,备注
+,接收到松轮完成信号 WhlLockStatus==0x02,or,
+,接收到松轮失败信号 WhlLockStatus==0x04,,
+,发送了请求松轮 DPACtrlModReq==0x09信号后，Propulsion子系统响 应超时（4s tunable）,,

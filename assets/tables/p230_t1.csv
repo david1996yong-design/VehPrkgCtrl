@@ -1,0 +1,4 @@
+﻿序号,条件,逻辑关系,备注
+,横纵向握手成功( AsyLatCtrlModReqGroupCfmd .LatCtrlMod==0x0D && AsyALgtCtrlModCfmd .AsyALgtCtrlMod1==0x0B),,(详见LC VehPrkgDynCtrl)
+,.,,
+,.,,

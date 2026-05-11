@@ -1,0 +1,2 @@
+﻿序号,条件,逻辑关系,备注
+,控车后触发中断条件后的30s内收到“继续泊车”按键 信号( PrkgIntrptReldBtn == 0x01 || 相应坐标 PrkgTouchCoornReq),,(详见651186)

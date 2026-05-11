@@ -1,0 +1,5 @@
+﻿（5） 若配置RPA-S的车型（CC 640 02/04），当满足Pre Active To Active泊入跳转条件时，车辆踩刹车静止，在,若配置RPA-S的车型（CC 640 02/04），当满足Pre Active To Active泊入跳转条件时，车辆踩刹车静止，在
+泊车界面显示RPA软开关，当收到点击“遥控泊车”的信号时，若档位处于非P档，ASM应发送挂P档信号给,
+,
+Propulsion子系统，同时进入RPA逻辑,
+,

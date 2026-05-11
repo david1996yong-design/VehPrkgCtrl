@@ -1,0 +1,3 @@
+﻿(故障上报条件),counter 出现错误，则上报故障
+Failed Criteria (故障失败条件),每20ms检测一次，若信号 EngSt1WdSts的checksum OR signal counter 出现错误，则判定为 故障
+Passed Criteria (故障成功条件),每20ms检测一次，若信号 EngSt1WdSts的checksum OR signal counter 检测无误，则判定无 故障

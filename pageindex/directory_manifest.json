@@ -1,0 +1,173 @@
+{
+  "kind": "pageindex-directory-manifest",
+  "source_directory": "/home/zy/qcraft-demo/VehPrkgCtrl",
+  "pageindex_repo": "https://github.com/VectifyAI/PageIndex.git",
+  "pageindex_install_path": "/home/zy/.local/share/PageIndex",
+  "processing_mode": "markdown_no_llm_summaries",
+  "notes": [
+    "PageIndex upstream accepts one Markdown file at a time; this manifest binds the per-file structures into one directory-level entrypoint.",
+    "Structures contain title hierarchy, node_id, and line_num by default. Use source_md + line_num to fetch the relevant Markdown section.",
+    "The OEM conversion keeps page screenshots and table crop images as ground truth; PageIndex indexes the Markdown navigation layer, not image pixels."
+  ],
+  "coverage": {
+    "markdown_files": 8,
+    "total_pageindex_nodes": 76,
+    "pages": 253,
+    "tables_total": 361,
+    "tables_markdown": 137,
+    "tables_llm": 0,
+    "tables_crop_fallback": 224
+  },
+  "files": [
+    {
+      "doc_name": "01_general_requirements",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/01_general_requirements.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/01_general_requirements_structure.json",
+      "line_count": 4203,
+      "node_count": 22,
+      "top_titles": [
+        "General Requirements"
+      ],
+      "sample_leaf_titles": [
+        "651068 v13 Car Configuration",
+        "651140 v1a1 VMM",
+        "653678 v3a4 Dock Bar",
+        "652548 v3a6a1 Non-inductive Park_Ethernet",
+        "1042380 v2a1 Non-inductive Park_CAN",
+        "652551 v3a9a1 Parking in and out of logical determination",
+        "659329 v1a4 Air suspension requirements",
+        "659425 v5a6a1 Setting item switch",
+        "677163 v4a5a1 APA Video Stream Display Content Requirement",
+        "677219 v13a1 No-Resident Button & Interface_Ethernet"
+      ]
+    },
+    {
+      "doc_name": "02_diagnostics",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/02_diagnostics.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/02_diagnostics_structure.json",
+      "line_count": 1144,
+      "node_count": 1,
+      "top_titles": [
+        "Diagnostics"
+      ],
+      "sample_leaf_titles": [
+        "Diagnostics"
+      ]
+    },
+    {
+      "doc_name": "03_kpi",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/03_kpi.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/03_kpi_structure.json",
+      "line_count": 2382,
+      "node_count": 2,
+      "top_titles": [
+        "KPI"
+      ],
+      "sample_leaf_titles": [
+        "846782 v1 Single parking space Requirements-1"
+      ]
+    },
+    {
+      "doc_name": "04_l3_condition_defined",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/04_l3_condition_defined.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/04_l3_condition_defined_structure.json",
+      "line_count": 1312,
+      "node_count": 7,
+      "top_titles": [
+        "L3 Condition Defined"
+      ],
+      "sample_leaf_titles": [
+        "650615 v2a12a1 System check before function on",
+        "651184 v1a7a1 System unrecoverable fault before handshaking",
+        "651185 v3a8a1 System recoverable fault before handshaking",
+        "651186 v2a9a1 System recoverable fault after handshaking",
+        "651187 v5a13a1 System unrecoverable fault after handshaking or when handshaking"
+      ]
+    },
+    {
+      "doc_name": "05_l3_state_transition",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/05_l3_state_transition.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/05_l3_state_transition_structure.json",
+      "line_count": 1478,
+      "node_count": 15,
+      "top_titles": [
+        "L3 State Transition"
+      ],
+      "sample_leaf_titles": [
+        "650401 v2a8 T1:OFF to Failure",
+        "650398 v6a1a7 T2:OFF to Searching",
+        "650494 v3a8 T3:Searching to Pre active",
+        "651319 v5a1a4 T4:S1 to Failure",
+        "651312 v4a5 T5:Searching to Quit",
+        "651314 v3a9 T6:Quit to Searching",
+        "650507 v3a1 T7:Pre active to Active",
+        "651321 v2a1 T9:Active to Suspend",
+        "651323 v2a2 T10:Suspend to Active",
+        "651324 v7a5 T11:S2 to Abort"
+      ]
+    },
+    {
+      "doc_name": "06_l3_state_execution",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/06_l3_state_execution.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/06_l3_state_execution_structure.json",
+      "line_count": 2187,
+      "node_count": 16,
+      "top_titles": [
+        "L3 State Execution"
+      ],
+      "sample_leaf_titles": [
+        "6.3.3.10.5.1.2.3.1 L2_State Description and Execution",
+        "650463 v11a2 OFF",
+        "650513 v20 ON",
+        "650464 v4a12a1 Searching",
+        "指尖泊车",
+        "650505 v5a6 Quit",
+        "当APA处于指尖泊车的Quit状态时",
+        "650499 v2a4 Pre active",
+        "650504 v3a4 Failure",
+        "发送PEB制动"
+      ]
+    },
+    {
+      "doc_name": "07_l2_uid_broadcast_requirements",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/07_l2_uid_broadcast_requirements.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/07_l2_uid_broadcast_requirements_structure.json",
+      "line_count": 2104,
+      "node_count": 1,
+      "top_titles": [
+        "L2_UID broadcast requirements"
+      ],
+      "sample_leaf_titles": [
+        "L2_UID broadcast requirements"
+      ]
+    },
+    {
+      "doc_name": "index",
+      "source_md": "/home/zy/qcraft-demo/VehPrkgCtrl/index.md",
+      "pageindex_structure_json": "/home/zy/qcraft-demo/VehPrkgCtrl/pageindex/results/index_structure.json",
+      "line_count": 85,
+      "node_count": 12,
+      "top_titles": [
+        "VehPrkgCtrl 文档索引"
+      ],
+      "sample_leaf_titles": [
+        "如何校对",
+        "章节一览",
+        "[General Requirements](01_general_requirements.md)",
+        "[Diagnostics](02_diagnostics.md)",
+        "[KPI](03_kpi.md)",
+        "[L3 Condition Defined](04_l3_condition_defined.md)",
+        "[L3 State Transition](05_l3_state_transition.md)",
+        "[L3 State Execution](06_l3_state_execution.md)",
+        "[L2_UID broadcast requirements](07_l2_uid_broadcast_requirements.md)",
+        "输出目录说明"
+      ]
+    }
+  ],
+  "recommended_ai_workflow": [
+    "Open this manifest first to select the likely chapter structure JSON.",
+    "Open the selected *_structure.json to navigate titles and line numbers.",
+    "Read the source Markdown around the selected line_num for actual content.",
+    "When table fidelity matters, follow the local image link in Markdown and compare against assets/pages/*.png."
+  ]
+}

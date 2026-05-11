@@ -1,0 +1,2 @@
+﻿序号,条件,逻辑关系,备注
+,所有可恢复故障条件恢复 && 车辆静止（ VehMtnSt==0x01 || 0x02 || 0x03）&& 踩刹车 BrkPedlPsd.BrkPedlPsd==0x01) 或挂P挡( DrvgDirDes==0x00) 或auto hold激活( LampReqByVehHld==0x01) 或保压（ StandStillMgrStsForHld==0x03）,and,(详见651185) 恢复至故障前的状态 回到指尖泊车Searching界 面

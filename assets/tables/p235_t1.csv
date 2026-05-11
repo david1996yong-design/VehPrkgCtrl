@@ -1,0 +1,4 @@
+﻿序号,条件,逻辑关系,备注
+,泊车完成,and,PAS/ADCU自行判断
+,方向盘回正( PinionSteerAgGroup.PinionSteerAg1),,误差±10°
+,泊入： EPB拉起( EpbSts==0x03 )且P挡拉起( DrvgDirDes ==0x00) || 泊出：,,如果4s后未满足该条件，则 状态跳转至Abort 注：计时起点从发送EPB和 档位请求开始

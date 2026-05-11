@@ -1,0 +1,1 @@
+﻿Passed Criteria (故障成功条件),"每200ms检测一次，若信号 PinionSteerAgGroup, SteerStsToParkAssi的UB位更新，则判定无 故障"

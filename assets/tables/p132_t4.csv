@@ -1,0 +1,3 @@
+﻿Function ID (关联故障ID),DTC (来源与GNDP编码),Description (对应编码的描述)
+S-121-01,E62B86,Invalid Data Received in WhlSpdCircumlReLe Bus Signal / Message Failures Signal invalid
+Warning Indicator (是否有故障指示),NotificationId (故障灯&故障文言警示ID),Fault indicator signal (触发CSD/HMI故障灯/文言指示的信号)

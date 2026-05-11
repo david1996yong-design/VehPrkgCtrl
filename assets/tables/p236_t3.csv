@@ -1,0 +1,2 @@
+﻿序号,状态机,跳转条件,逻辑关系,跳转界面
+,Searching Quit Failure Abort Completed,1、接收到APA“退出”按键信号 DrvrAsscSysBtnPush==0x05  ·  2、接收到APA硬开关信号（包括自 定义按键/硬开关） DrvrAsscSysBtnPush==0x05  ·  3、接收到Home按键信号 DrvrAsscSysBtnPush==0x05  ·  4、接收到Dock栏内APA功能软开关 信号 DrvrAsscSysBtnPush==0x05 注：收到以上信号时，立即退出功能,,1、如果此时为R挡，退到AVM界面  ·  2、如果此时为非R挡，退到车机主 界面

@@ -1,0 +1,2 @@
+﻿开关,驾驶员点击开关HMI向ASM发送的信号,ASM向HMI反馈的 信号,备注
+泊车速度模式切 换按键,"ADUserSettingService. ADUserSettingSts. IdtADUSItems.[Key,Value]",/,ASM不做反馈

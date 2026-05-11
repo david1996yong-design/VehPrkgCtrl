@@ -1,0 +1,6 @@
+﻿序号,条件,逻辑关系,备注
+,Usage mode＝driving( VehModMngtGlbSafe1.UsgModSts1 ==0x0D),and,
+,Car mode＝Normal ( VehModMngtGlbSafe1.CarModSts1 ==0x0),,
+,向前车速：0km/h≤车速≤25km/h（0km/h≤ VehSpdLgt .VehSpdLgtA≤25km/h && VehSpdLgt.VehSpdLgtQf ==0x03) || 向后车速：0km/h≤车速≤11km/h（0km/h≤ VehSpdLgt .VehSpdLgtA≤11km/h && VehSpdLgt.VehSpdLgtQf ==0x03) || 车辆静止 VehMtnSt==0x01 || 0x02 || 0x03,,
+,满足APA自检条件,,
+,泊车控制器（PAS/ADCU）无故障,,

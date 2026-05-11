@@ -1,0 +1,118 @@
+{
+  "doc_name": "01_general_requirements",
+  "line_count": 4203,
+  "structure": [
+    {
+      "title": "General Requirements",
+      "node_id": "0000",
+      "line_num": 1,
+      "nodes": [
+        {
+          "title": "651068 v13 Car Configuration",
+          "node_id": "0001",
+          "line_num": 11
+        },
+        {
+          "title": "651140 v1a1 VMM",
+          "node_id": "0002",
+          "line_num": 915
+        },
+        {
+          "title": "653678 v3a4 Dock Bar",
+          "node_id": "0003",
+          "line_num": 917
+        },
+        {
+          "title": "652548 v3a6a1 Non-inductive Park_Ethernet",
+          "node_id": "0004",
+          "line_num": 977
+        },
+        {
+          "title": "1042380 v2a1 Non-inductive Park_CAN",
+          "node_id": "0005",
+          "line_num": 1360
+        },
+        {
+          "title": "652551 v3a9a1 Parking in and out of logical determination",
+          "node_id": "0006",
+          "line_num": 1677
+        },
+        {
+          "title": "659329 v1a4 Air suspension requirements",
+          "node_id": "0007",
+          "line_num": 1792
+        },
+        {
+          "title": "659425 v5a6a1 Setting item switch",
+          "node_id": "0008",
+          "line_num": 1896
+        },
+        {
+          "title": "677163 v4a5a1 APA Video Stream Display Content Requirement",
+          "node_id": "0009",
+          "line_num": 1961
+        },
+        {
+          "title": "677219 v13a1 No-Resident Button & Interface_Ethernet",
+          "node_id": "0010",
+          "line_num": 2168
+        },
+        {
+          "title": "677219 自定义泊车按键",
+          "node_id": "0011",
+          "line_num": 2170
+        },
+        {
+          "title": "682498 v4 Signal fault handling policy",
+          "node_id": "0012",
+          "line_num": 2948
+        },
+        {
+          "title": "692152自定义泊车相关",
+          "node_id": "0013",
+          "line_num": 3033
+        },
+        {
+          "title": "692152 v6 APA Video Stream Display Control Requirements-Cameras on DHU",
+          "node_id": "0014",
+          "line_num": 3035
+        },
+        {
+          "title": "714149 v7 Wisdom Parking",
+          "node_id": "0015",
+          "line_num": 3252
+        },
+        {
+          "title": "839727 v4 DPA Control Mode",
+          "node_id": "0016",
+          "line_num": 3457
+        },
+        {
+          "title": "840175 v6 user-defined parking_Ethernet",
+          "node_id": "0017",
+          "line_num": 3547
+        },
+        {
+          "title": "852834 v1 Dectect Parking Slot in any vehicle attitude",
+          "node_id": "0018",
+          "line_num": 3894
+        },
+        {
+          "title": "1030314 v3 Rearview mirror folding and unfolding strategy when active",
+          "node_id": "0019",
+          "line_num": 3958
+        },
+        {
+          "title": "1031987 v3a1 Send prompt information to the HMI based on the DWM table",
+          "node_id": "0020",
+          "line_num": 4063
+        },
+        {
+          "title": "1042949 v1a1 APA Lighting Requirements",
+          "node_id": "0021",
+          "line_num": 4145
+        }
+      ]
+    }
+  ]
+}

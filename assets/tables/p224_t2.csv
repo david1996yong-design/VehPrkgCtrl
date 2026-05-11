@@ -1,0 +1,6 @@
+﻿序号,,条件,逻辑关系,备注
+,,车辆静止( VehMtnSt==0x01 || 0x02 || 0x03),and,
+,2.1,踩刹车( BrkPedlPsd.BrkPedlPsd==0x01)或挂P挡( DrvgDirDes ==0x0)或auto hold激活( LampReqByVehHld==0x01)或保压（ StandStillMgrStsForHld==0x03）,,2.1针对无海外销 售的项目。2.2针 对有海外销售的 项目
+,2.2,踩刹车( BrkPedlPsd.BrkPedlPsd==0x01),,
+,,点击开始泊出按钮( DrvrAsscSysBtnPush==0x0A),,
+,,无控车前可恢复故障条件和不可恢复故障条件发生,,(详见651185) (详见651184)

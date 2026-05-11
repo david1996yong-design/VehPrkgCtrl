@@ -1,0 +1,4 @@
+﻿序号,条件,逻辑关系,备注
+,有控车前可恢复故障条件发生,or,(详见651185)
+,车辆运动,,
+,车辆静止( VehMtnSt==0x01 || 0x02 || 0x03)&& 未踩刹车 BrkPedlPsd.BrkPedlPsd==0x0 && 未挂P 档 DrvgDirDes!=0x0 && auto hold未激活 LampReqByVehHld!=0x01&& 车辆未处于保压状态,,

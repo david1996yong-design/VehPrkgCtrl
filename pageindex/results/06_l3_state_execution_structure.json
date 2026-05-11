@@ -1,0 +1,88 @@
+{
+  "doc_name": "06_l3_state_execution",
+  "line_count": 2187,
+  "structure": [
+    {
+      "title": "L3 State Execution",
+      "node_id": "0000",
+      "line_num": 1,
+      "nodes": [
+        {
+          "title": "6.3.3.10.5.1.2.3.1 L2_State Description and Execution",
+          "node_id": "0001",
+          "line_num": 11
+        },
+        {
+          "title": "650463 v11a2 OFF",
+          "node_id": "0002",
+          "line_num": 13
+        },
+        {
+          "title": "650513 v20 ON",
+          "node_id": "0003",
+          "line_num": 107
+        },
+        {
+          "title": "650464 v4a12a1 Searching",
+          "node_id": "0004",
+          "line_num": 242
+        },
+        {
+          "title": "指尖泊车",
+          "node_id": "0005",
+          "line_num": 716
+        },
+        {
+          "title": "650505 v5a6 Quit",
+          "node_id": "0006",
+          "line_num": 1271
+        },
+        {
+          "title": "当APA处于指尖泊车的Quit状态时",
+          "node_id": "0007",
+          "line_num": 1327
+        },
+        {
+          "title": "650499 v2a4 Pre active",
+          "node_id": "0008",
+          "line_num": 1471
+        },
+        {
+          "title": "650504 v3a4 Failure",
+          "node_id": "0009",
+          "line_num": 1518
+        },
+        {
+          "title": "发送PEB制动",
+          "node_id": "0010",
+          "line_num": 1520
+        },
+        {
+          "title": "650501 v8a6 APA Active",
+          "node_id": "0011",
+          "line_num": 1561
+        },
+        {
+          "title": "839710 v6 DPA Active",
+          "node_id": "0012",
+          "line_num": 1715
+        },
+        {
+          "title": "650502 v3a10a1 Suspend",
+          "node_id": "0013",
+          "line_num": 1880
+        },
+        {
+          "title": "650503 v4a6 Abort",
+          "node_id": "0014",
+          "line_num": 2059
+        },
+        {
+          "title": "650506 v6a5a1 Completed",
+          "node_id": "0015",
+          "line_num": 2141
+        }
+      ]
+    }
+  ]
+}

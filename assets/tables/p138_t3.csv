@@ -1,0 +1,5 @@
+﻿Function ID (关联故障ID),DTC (来源与GNDP编码),Description (对应编码的描述)
+S-121-01,D14A87,Interrupted Communication with Zone Controller Unit Driver Master (ZCUDM) Bus Signal / Message Failures Missing message
+Warning Indicator (是否有故障指示),NotificationId (故障灯&故障文言警示ID),Fault indicator signal (触发CSD/HMI故障灯/文言指示的信号)
+Yes,CSD-Notification 181,DrvrAsscSysDisp==0x22
+Test Run Criteria (故障使能条件),_ 在以下情况下，控制模块开始测试故障诊断码：  ·  1、车辆模式转换5±2s内应该限制故障检测。  ·  2、在车辆使用模式转换的5±2s内应该限制故障检测。  ·  3、车辆模式处于工厂（Factory）、运输(Transport)、撞击(Crash)模式时应禁止故障监控。  ·  4、当电源可用性受到限制时，所有DTC测试应被禁止。  ·  5、车辆电压处于10 -18V正常电压范围内才可检测。,

@@ -1,0 +1,70 @@
+{
+  "doc_name": "index",
+  "line_count": 85,
+  "structure": [
+    {
+      "title": "VehPrkgCtrl 文档索引",
+      "node_id": "0000",
+      "line_num": 1,
+      "nodes": [
+        {
+          "title": "如何校对",
+          "node_id": "0001",
+          "line_num": 5
+        },
+        {
+          "title": "章节一览",
+          "node_id": "0002",
+          "line_num": 12
+        },
+        {
+          "title": "章节内容简介",
+          "node_id": "0003",
+          "line_num": 24,
+          "nodes": [
+            {
+              "title": "[General Requirements](01_general_requirements.md)",
+              "node_id": "0004",
+              "line_num": 26
+            },
+            {
+              "title": "[Diagnostics](02_diagnostics.md)",
+              "node_id": "0005",
+              "line_num": 32
+            },
+            {
+              "title": "[KPI](03_kpi.md)",
+              "node_id": "0006",
+              "line_num": 38
+            },
+            {
+              "title": "[L3 Condition Defined](04_l3_condition_defined.md)",
+              "node_id": "0007",
+              "line_num": 44
+            },
+            {
+              "title": "[L3 State Transition](05_l3_state_transition.md)",
+              "node_id": "0008",
+              "line_num": 50
+            },
+            {
+              "title": "[L3 State Execution](06_l3_state_execution.md)",
+              "node_id": "0009",
+              "line_num": 56
+            },
+            {
+              "title": "[L2_UID broadcast requirements](07_l2_uid_broadcast_requirements.md)",
+              "node_id": "0010",
+              "line_num": 62
+            }
+          ]
+        },
+        {
+          "title": "输出目录说明",
+          "node_id": "0011",
+          "line_num": 68
+        }
+      ]
+    }
+  ]
+}

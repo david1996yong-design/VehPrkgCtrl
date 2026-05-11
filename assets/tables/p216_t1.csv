@@ -1,0 +1,15 @@
+﻿,关联系统故障,,软件逻辑判断
+,车辆模式不满足,,VehModMngtGlbSafe1.CarModSts1 !=0x0:Normal
+,后转故障,,PVMCVehCtrlSts1.RWSActrSts != 0x01&&0x02
+,电源模式不满足,,VehModMngtGlbSafe1.UsgModSts != 0xD:Driving
+,坡度过陡(坡度＞15%）,,
+,雨量过大(＞14.4mm/h）,,RainfallAmnt != 0x0F && 0x0D >= RainfallAmnt >= 0x10
+,悬架异常,,SuspFailrSts.SuspFailrSts !=0x0
+,使用SOS电话,,CalltypeAndSts .ecallstatus=0x01/0x02/0x03/0x04/0x0
+,EPB被干预,,EPB状态从释放（ EpbSts == 0x09:ActrAllReld）跳变到拉起( EpbSts == 0x03:AllAppld)
+,挡位被干预,,GearMov == 0x01/0x03
+,方向盘被干预,,SteerStsToParkAssi == 0x04
+,轮子卡住||车身无法移动||机 械车位的泊入最后一步前后 轮因斜坡或限位装置阻力卡 住无法通过,,软件逻辑判断
+,泊入过程中揉库次数超20次|| 泊出过程中揉库次数超8次|| 指尖泊车过程中揉库次数超 20次,,软件逻辑判断
+,控制横向跟踪误差超出阈值 5cm,,软件逻辑判断
+,当速度多模式设定为“舒适 （平顺）”时，控车速度高于 4km/h，且车速维持1s）|| （当速度多模式设定为“效 率”时，控车速度高于 6km/h，且车速维持1s）,,平顺模式： PrkgSpdReq==0x01 效率模式： PrkgSpdReq==0x01

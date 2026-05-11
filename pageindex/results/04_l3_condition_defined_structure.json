@@ -1,0 +1,45 @@
+{
+  "doc_name": "04_l3_condition_defined",
+  "line_count": 1312,
+  "structure": [
+    {
+      "title": "L3 Condition Defined",
+      "node_id": "0000",
+      "line_num": 1,
+      "nodes": [
+        {
+          "title": "6.3.3.10.5.1.2 L3_StateMachine",
+          "node_id": "0001",
+          "line_num": 11,
+          "nodes": [
+            {
+              "title": "650615 v2a12a1 System check before function on",
+              "node_id": "0002",
+              "line_num": 13
+            },
+            {
+              "title": "651184 v1a7a1 System unrecoverable fault before handshaking",
+              "node_id": "0003",
+              "line_num": 279
+            },
+            {
+              "title": "651185 v3a8a1 System recoverable fault before handshaking",
+              "node_id": "0004",
+              "line_num": 774
+            },
+            {
+              "title": "651186 v2a9a1 System recoverable fault after handshaking",
+              "node_id": "0005",
+              "line_num": 928
+            },
+            {
+              "title": "651187 v5a13a1 System unrecoverable fault after handshaking or when handshaking",
+              "node_id": "0006",
+              "line_num": 1134
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

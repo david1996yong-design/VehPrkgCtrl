@@ -1,0 +1,2 @@
+﻿序号,条件,逻辑关系,备注
+,接收到用户点击可泊车位时 AutPrkgHandSlotNrTrue=X；,And,

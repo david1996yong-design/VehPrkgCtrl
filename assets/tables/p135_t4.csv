@@ -1,0 +1,3 @@
+﻿Function ID (关联故障ID),DTC (来源与GNDP编码),Description (对应编码的描述)
+S-121-01,E78D83,Corrupted Data Received In PinionSteerAgGroup Bus Signal / Message Failures Value of signal protection calculation incorrect
+Warning Indicator,NotificationId,Fault indicator signal

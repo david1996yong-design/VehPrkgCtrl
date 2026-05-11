@@ -1,0 +1,83 @@
+{
+  "doc_name": "05_l3_state_transition",
+  "line_count": 1478,
+  "structure": [
+    {
+      "title": "L3 State Transition",
+      "node_id": "0000",
+      "line_num": 1,
+      "nodes": [
+        {
+          "title": "650401 v2a8 T1:OFF to Failure",
+          "node_id": "0001",
+          "line_num": 11
+        },
+        {
+          "title": "650398 v6a1a7 T2:OFF to Searching",
+          "node_id": "0002",
+          "line_num": 124
+        },
+        {
+          "title": "650494 v3a8 T3:Searching to Pre active",
+          "node_id": "0003",
+          "line_num": 419
+        },
+        {
+          "title": "651319 v5a1a4 T4:S1 to Failure",
+          "node_id": "0004",
+          "line_num": 476
+        },
+        {
+          "title": "651312 v4a5 T5:Searching to Quit",
+          "node_id": "0005",
+          "line_num": 514
+        },
+        {
+          "title": "651314 v3a9 T6:Quit to Searching",
+          "node_id": "0006",
+          "line_num": 615
+        },
+        {
+          "title": "650507 v3a1 T7:Pre active to Active",
+          "node_id": "0007",
+          "line_num": 738
+        },
+        {
+          "title": "651321 v2a1 T9:Active to Suspend",
+          "node_id": "0008",
+          "line_num": 775
+        },
+        {
+          "title": "651323 v2a2 T10:Suspend to Active",
+          "node_id": "0009",
+          "line_num": 777
+        },
+        {
+          "title": "651324 v7a5 T11:S2 to Abort",
+          "node_id": "0010",
+          "line_num": 833
+        },
+        {
+          "title": "651316 v4a3 T12:Active to Completed",
+          "node_id": "0011",
+          "line_num": 1027
+        },
+        {
+          "title": "651313 v6a11a1 T13:ON to OFF",
+          "node_id": "0012",
+          "line_num": 1062
+        },
+        {
+          "title": "839607 v1 T16:APA Active to DPA Active",
+          "node_id": "0013",
+          "line_num": 1383
+        },
+        {
+          "title": "852161 v1a3 T18:Suspend to Searching",
+          "node_id": "0014",
+          "line_num": 1419
+        }
+      ]
+    }
+  ]
+}
